@@ -1,0 +1,1 @@
+{"name":"Local: test","url":"c:\\Weather-Web\\test.cpp","tests":[{"id":1754567469455,"input":"10\n8225071\n6349752\n4870361\n9655480\n1650918\n3683791\n7758674\n6383468\n78020\n6547561","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Weather-Web\\test.cpp","group":"local","local":true}
